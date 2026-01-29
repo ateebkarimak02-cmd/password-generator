@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password-Generator</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=content_copy" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="heading">
+            Password-Generator
+        </h2>
+        <div class="inputbox">
+            <input type="text" id="input" disabled>
+            <span class="material-symbols-outlined" id="icon">
+                content_copy 
+            </span>
+        </div>
+        <input type="range" id="slider" max="20" min="1">
+        <div class="pass-length">
+            <p>password length</p>
+            <span id="slidervalue"></span>
+        </div>
+        <div class="letters">
+            <label for="uppercase-letters">include uppercase letters (A-Z)</label>
+            <input type="checkbox" name="uppercase-letters" id="uppercase-letters-checkbox">
+        </div>
+        <div class="letters">
+            <label for="lowercase-letters">include lowercase letters (a-z)</label>
+            <input type="checkbox" name="lowercase-letters" id="lowercase-letters-checkbox">
+        </div>
+        <div class="letters">
+            <label for="numbers">include numbers (0-9)</label>
+            <input type="checkbox" name="numbers" id="numbers-checkbox">
+        </div>
+        <div class="letters">
+            <label for="special-character">include special character (@-*)</label>
+            <input type="checkbox" name="special-character" id="special-character-checkbox">
+        </div>
+        <button id="generate-password">generate password</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
